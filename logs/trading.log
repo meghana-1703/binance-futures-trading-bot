@@ -1,0 +1,18 @@
+Sample MARKET order log
+Sample LIMIT order log
+2026-06-14 12:52:14,558 INFO Order Request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001'}
+2026-06-14 12:52:14,570 INFO Order Response: {'orderId': 123456789, 'symbol': 'BTCUSDT', 'status': 'NEW', 'side': 'BUY', 'type': 'MARKET', 'executedQty': '0.001', 'avgPrice': '0.00'}
+2026-06-14 12:52:34,969 INFO Order Request: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.001', 'price': '110000'}
+2026-06-14 12:52:34,969 INFO Order Response: {'orderId': 123456789, 'symbol': 'BTCUSDT', 'status': 'NEW', 'side': 'SELL', 'type': 'LIMIT', 'executedQty': '0.001', 'avgPrice': '0.00', 'price': '110000'}
+2026-06-14 12:53:49,704 INFO Order Request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001'}
+2026-06-14 12:53:49,704 INFO Order Response: {'orderId': 123456789, 'symbol': 'BTCUSDT', 'status': 'NEW', 'side': 'BUY', 'type': 'MARKET', 'executedQty': '0.001', 'avgPrice': '0.00'}
+2026-06-14 12:54:21,346 INFO Order Request: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.001', 'price': '110000'}
+2026-06-14 12:54:21,347 INFO Order Response: {'orderId': 123456789, 'symbol': 'BTCUSDT', 'status': 'NEW', 'side': 'SELL', 'type': 'LIMIT', 'executedQty': '0.001', 'avgPrice': '0.00', 'price': '110000'}
+2026-06-14 15:56:56,840 INFO Order Request: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.001', 'price': '110000'}
+2026-06-14 15:56:56,840 INFO Order Response: {'orderId': 123456789, 'symbol': 'BTCUSDT', 'status': 'NEW', 'side': 'SELL', 'type': 'LIMIT', 'executedQty': '0.001', 'avgPrice': '0.00', 'price': '110000'}
+2026-06-14 15:57:10,995 INFO Order Request: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.001', 'price': '110000'}
+2026-06-14 15:57:10,995 INFO Order Response: {'orderId': 123456789, 'symbol': 'BTCUSDT', 'status': 'NEW', 'side': 'SELL', 'type': 'LIMIT', 'executedQty': '0.001', 'avgPrice': '0.00', 'price': '110000'}
+2026-06-14 16:07:27,686 INFO Order Request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001'}
+2026-06-14 16:07:27,686 INFO Order Response: {'orderId': 123456789, 'symbol': 'BTCUSDT', 'status': 'NEW', 'side': 'BUY', 'type': 'MARKET', 'executedQty': '0.001', 'avgPrice': '0.00'}
+2026-06-14 16:07:31,365 INFO Order Request: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.001', 'price': '110000'}
+2026-06-14 16:07:31,365 INFO Order Response: {'orderId': 123456789, 'symbol': 'BTCUSDT', 'status': 'NEW', 'side': 'SELL', 'type': 'LIMIT', 'executedQty': '0.001', 'avgPrice': '0.00', 'price': '110000'}
